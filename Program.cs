@@ -343,7 +343,7 @@ class Test
         int i = 0;
         for (i = 0; i <= 10; i += 3)
         {
-            Console.WriteLine("The odd numbers are:" + i);
+            Console.WriteLine("The odd number are:" + i);
         }
     }
 }
