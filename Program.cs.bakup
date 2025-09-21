@@ -1,0 +1,325 @@
+﻿// // See https://aka.ms/new-console-template for more information
+// using System;
+// using System.IO;
+// using System.Collections.Generic;
+
+
+// // string v1 = "A,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z";
+// // Console.WriteLine("the length of the string is :" + v1.Length);
+// // string text = "HELLO WORLD";
+// // Console.WriteLine(text.ToLower());
+
+// //         string f1 = "Shruthi";
+// //         string f2 = "Periasamy";
+// //         // string f3 = f1 + f2;
+// //         // Console.WriteLine("The name is : " + f3);
+// //         string f3 = string.Concat(f1, f2);
+// //         Console.WriteLine(f3);
+// //     }
+// // }
+
+// // Console.WriteLine("Enter the number");
+
+// //     int v1 = Convert.ToInt32(Console.ReadLine());
+// //     Console.WriteLine("The first number is " + v1); // to get the value from the user and printing the 
+// //    //  result in their sum //
+// //     int v2 = Convert.ToInt32(Console.ReadLine());
+// //     Console.WriteLine("Enter the second number:");
+// //     Console.WriteLine( + v2);
+// //     int v3 = v1 + v2;
+// //     Console.WriteLine("the result is :" + v3);
+// // int x = 10;
+// // int y = 40;
+// // string message = $"The value of x is:{ x} The value of y is :  { y} The total sum is { x + y} ";
+// // Console.WriteLine(message);
+
+// // string x = "Shruthi";
+// // string y = "32";
+// // string z = $"The value of x is : {x} and I am  {y} years old";
+// // Console.WriteLine(z);
+// // DateTime now = DateTime.Now;
+// // DateTime today = DateTime.Today;
+// // string myString = " Hello";
+// // Console.WriteLine(myString[1]);
+
+// // string myName = "Shruthi";
+// // Console.WriteLine(myName[5]);
+// // string text = "my name is \"Shruthi \" from India ";
+// // Console.WriteLine(text);
+
+
+
+
+
+
+
+// // string writeText = "Hello World!\n";
+// // File.WriteAllText("filename.text", writeText);
+// // string writeText1 = "Praveen\n";
+// // // File.WriteAllText("filename.text", writeText1);
+// // File.AppendAllText("filename.text", writeText1);
+// // string readText = File.ReadAllText("filename.text");
+
+// // Stack<int> Stack = new Stack<int>();
+// // Stack.Push(10);
+// // Stack.Push(20);
+// // Stack.Push(30);
+// // Console.WriteLine("The top element is :" + Stack.Peek());
+// // int top = Stack.Pop();
+// // Console.WriteLine(top);
+// // int a1 = Stack.Count();
+// // Console.WriteLine("The remaining numbers are:" + a1);
+// // int i = 25;
+// // for (i = 0; i <= 10; i++)
+// // {
+// //     Stack.Push(i);
+// //     Console.WriteLine("The value is " + i);
+// // }
+
+
+//         //     {
+
+//         //         string writeText = "shruthi";
+//         //         File.WriteAllText("Filename.txt", writeText);
+
+//         //         string readText = File.ReadAllText("Filename.txt");
+//         //         Console.WriteLine(readText);
+//         //     }
+//         // }
+
+
+//         //     try
+//         //     {
+//         //         int number = int.Parse("hello");
+//         //         Console.WriteLine("The number is :" + number);
+
+//         //     }
+//         //     catch (FormatException ex)
+
+//         //     {
+//         //         Console.WriteLine("Error : That was not valid ");
+//         // }
+//         //         try
+//         //         {
+//         //             int[] myNumbers = { 1, 2, 3 };
+//         //             Console.WriteLine(myNumber[10]);
+
+//         //         }
+
+//         //         catch (Exception e)
+
+//         //         {
+//         //             Console.WriteLine(e.message);
+//         //         }
+//         //     }
+//         // // }
+//         // namespace MyApplication
+//         // {
+//         //   class Program
+//         //   {
+//         //     static void Main(string[] args)
+//         //     {
+//         //       try
+//         //       {
+//         //         int[] myNumbers = {1, 2, 3};
+//         //         Console.WriteLine(myNumbers[10]);
+//         //       }
+//         //       catch (Exception e)
+//         //       {
+//         //         Console.WriteLine("Something went wrong.");
+//         //       }    
+//         //     }
+//         //   }
+//         // }
+
+// // class Program
+// //     {
+// //         static void Main(string[] args)
+// //         {
+// //             //            
+
+// //             // try , Catch, Finally
+
+// //             try
+// //             {
+
+// //                 int[] myNumbers = { 1, 2, 3, 4, 5 };
+// //                 Console.WriteLine(myNumbers[10]);
+// //             }
+// //             catch (Exception e)
+// //             {
+// //                 Console.WriteLine("Invalid error & something went wrong");
+
+// //             }
+// //             finally
+// //             {
+// //                 Console.WriteLine("The 'try catch' is finished ");
+// //             }
+// //         }
+// //     }
+
+// using System;
+
+// class Program
+// {
+//     // Non-void method: calculates and returns the square
+//      int SquareReturn(int number)
+//     {
+
+//         return number * number; // returns the result
+//     }
+
+//     // Void method: prints the square directly
+//     static void SquarePrint(int number)
+//     {
+//         Console.WriteLine("Void method: Square of " + number + " is: " + (number * number));
+//     }
+
+//     static void Main()
+//     {
+//         int num = 5;
+
+//         // Call non-void method and store result
+//         int result = Program.SquareReturn(num);
+
+//         Program instance1 = new();
+//         int result1 = instance1.SquareReturn(num);
+//         int result2 = instance1.SquarePrint(num);
+
+//         Console.WriteLine("Non-void method: Square of " + num + " is: " + result);
+
+//         // Call void method
+//         SquarePrint(num);
+
+//         // Demonstrating reuse of non-void result
+//         int doubleSquare = result * 2;
+//         Console.WriteLine("Using non-void result for further calculation (double the square): " + doubleSquare);
+//     }
+// }
+
+// using System.Runtime.CompilerServices;
+
+// class Program
+// {
+// //     static void MyMethod()
+//     {
+//         Console.WriteLine("It is executed");
+//     }
+
+//     static void Main(string[] args)
+//     {
+//         MyMethod();
+//         MyMethod();
+//         MyMethod();
+//     }
+// }
+
+// static void MyMethod(String fname)
+// {
+//     Console.WriteLine(fname + " " + "My value");
+
+// }
+// static void Main(string[] args)
+// {
+//     MyMethod("Liam");
+//     MyMethod("Jenny");
+//     MyMethod("Aarav");
+
+// }
+// }
+
+
+//     static void MyMethod(string country = "Sweden")
+//     {
+//         Console.WriteLine(country);
+//     }
+//     static void Main(string[] args)
+//     {
+//         MyMethod();
+//     }
+// }
+// static int MyMethod(int x = 10)
+// {
+//     return 5 + x;
+
+// }
+//     static void Main(string[] args)
+//     {
+//         int result = MyMethod(3);
+//         Console.WriteLine("The result is :" + result);
+
+
+//         Console.WriteLine("The result is ", +MyMethod(10));
+//     }
+// }
+
+//     static void MyMethod(string fname, int age)
+//     {
+//         Console.WriteLine("Hello" + " " + fname + " " + "your age is " + age);
+//     }
+//     static void Main(string[] args)
+//     {
+//         MyMethod("Alice", 30);
+//         MyMethod("Shruthi", 16);
+//         MyMethod();
+
+//     }
+// }
+
+// Default Parameter
+
+//     static int MyMethod(int x)
+//     {
+//         return 5 + x;
+//     }
+//     static void Main(string[] args)
+//     {
+//         Console.WriteLine("The result is :" + MyMethod(10));
+//     }
+// }
+
+//     static int MyMethod(int x, int y)
+//     {
+//         return x + y;
+//     }
+//     static void Main(string[] args)
+//     {
+//         int z = MyMethod(10, 30);
+//         Console.WriteLine("The result is " + z);
+//     }
+// }
+
+//     static void MyMethod(string child1, string child2)
+//     {
+//         Console.WriteLine("The younger child is :" + child2);
+
+//     }
+//     static void Main(string[] args)
+//     {
+//         MyMethod(child1: "rita", child2: " Geetha");
+//     }
+// }
+
+
+
+class Test
+{
+    static int PlusMethod(int x, int y)
+    {
+        return x + y;
+
+    }
+
+    static double PlusMethod(double x, double y)
+{
+    return x + y;
+    }
+
+    static void Main(string[] args)
+{
+    int num1 = PlusMethod(8, 10);
+    double num2 = PlusMethod(2.5, 3.0);
+    Console.WriteLine(num1);
+    Console.WriteLine(num2);
+    }
+}
