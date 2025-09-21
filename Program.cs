@@ -331,14 +331,6 @@ class Test
 {
     static void Main(string[] args)
     {
-        //         int i = 0;
-        //         while (i < 5)
-        //         {
-        //             Console.WriteLine(i);
-        //             i++;
-        //         }
-        //     }
-        // }
 
         int i = 0;
         for (i = 0; i <= 10; i += 3)
